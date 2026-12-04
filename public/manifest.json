@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Region Search",
+  "description": "Search Google with a region of your choice.",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Region Search",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}
